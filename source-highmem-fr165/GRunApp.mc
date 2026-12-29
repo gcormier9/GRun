@@ -11,7 +11,7 @@ class GRunApp extends Application.AppBase
   {
     //System.println("Garmin Fr165 (High Memory)");
     AppBase.initialize();
-    gRunView = new GRunView();
+    gRunView = new GRunViewHighMem();
   }
   
   
